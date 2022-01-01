@@ -15,7 +15,7 @@
 
 如果你有什么好的想法请提交 [**Issues**](https://github.com/hushenghao/NativeTools/issues) 或 [**Pull requests**](https://github.com/hushenghao/NativeTools/pulls)
 
-[无法隐藏锁屏通知？](./docs/hide_lock_notification.md)
+[无法隐藏锁屏通知？](https://github.com/hushenghao/NativeTools/wiki/Hide-lock-screen-notification)
 
 ## 应用截图
 
