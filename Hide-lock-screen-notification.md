@@ -1,4 +1,3 @@
-# Hide lock screen notification
 
 Does this document tell you how to modify the Settings to hide the "Net Monitor" lock screen notification.
 
