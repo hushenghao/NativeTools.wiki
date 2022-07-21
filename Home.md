@@ -1,6 +1,6 @@
 # 网速指示器
 
-![icon](docs/images/ic_launcher.png)
+![icon](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/ic_launcher.png)
 
 一个在系统状态栏显示当前网速的App，并在通知栏显示详细数据，主要针对原生ROM。
 
@@ -21,7 +21,7 @@
 
 ## 应用截图
 
-![screenshot](docs/images/screenshot.png)
+![screenshot](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/screenshot.png)
 
 ## 应用下载
 
@@ -32,5 +32,5 @@
 Email：[dede.hu@qq.com](mailto:dede.hu@qq.com)
 
 ## 捐赠
-![alipay](docs/images/qrcode_alipay.jpeg)
-![wxpay](docs/images/qrcode_wxpay.jpeg)
+![alipay](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/qrcode_alipay.jpeg)
+![wxpay](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/qrcode_wxpay.jpeg)
