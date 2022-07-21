@@ -21,7 +21,7 @@
 
 ## 应用截图
 
-![screenshot](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/screenshot.png)
+![screenshot](https://github.com/hushenghao/NativeTools/blob/develop/docs/images/screenshot.png)
 
 ## 应用下载
 
@@ -32,5 +32,5 @@
 Email：[dede.hu@qq.com](mailto:dede.hu@qq.com)
 
 ## 捐赠
-![alipay](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/qrcode_alipay.jpeg)
-![wxpay](https://raw.githubusercontent.com/hushenghao/NativeTools/develop/docs/images/qrcode_wxpay.jpeg)
+![alipay](https://github.com/hushenghao/NativeTools/blob/develop/docs/images/qrcode_alipay.jpeg)
+![wxpay](https://github.com/hushenghao/NativeTools/blob/develop/docs/images/qrcode_wxpay.jpeg)
